@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Civic Registration Liveness Check - FaceOnLive SDK</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main>
+    <h1>Civic Registration Liveness Check</h1>
+    <p>Verify that a person registering online is physically present.</p>
+    <video id="camera" autoplay playsinline muted></video>
+      <canvas id="snapshot" hidden></canvas>
+      <div class="actions">
+        <button id="capture" type="button">Take photo</button>
+      </div>
+      <p id="status" role="status"></p>
+      <pre id="result" hidden></pre>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
